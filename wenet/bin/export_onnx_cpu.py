@@ -49,7 +49,7 @@ def get_args():
                         type=int,
                         help='cache chunks')
     parser.add_argument('--reverse_weight',
-                        default=0.5,
+                        default=0.3,
                         type=float,
                         help='reverse_weight in attention_rescoing')
     args = parser.parse_args()
